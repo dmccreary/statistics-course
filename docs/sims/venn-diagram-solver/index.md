@@ -1,7 +1,9 @@
 ---
 title: Venn Diagram Problem Solver
 description: Interactive tool for solving probability problems using Venn diagrams, calculating counts and probabilities for overlapping events.
-image: /sims/venn-diagram-solver/venn-diagram-solver.png
+image: sims/venn-diagram-solver/venn-diagram-solver.png
+social:
+  cards: false
 ---
 
 # Venn Diagram Problem Solver

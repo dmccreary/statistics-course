@@ -1,7 +1,9 @@
 ---
 title: CI Construction Walkthrough
 description: Step-by-step interactive calculator for constructing confidence intervals for proportions.
-image: /sims/ci-construction-walkthrough/ci-construction-walkthrough.png
+image: sims/ci-construction-walkthrough/ci-construction-walkthrough.png
+social:
+  cards: false
 ---
 
 # Confidence Interval Construction Walkthrough

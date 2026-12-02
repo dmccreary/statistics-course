@@ -1,7 +1,9 @@
 ---
 title: Geometric Distribution Simulator
 description: Interactive simulation that runs trials until first success, building up the geometric distribution empirically and comparing to theoretical probabilities.
-image: /sims/geometric-distribution-sim/geometric-distribution-sim.png
+image: sims/geometric-distribution-sim/geometric-distribution-sim.png
+social:
+  cards: false
 ---
 
 # Geometric Distribution Simulator

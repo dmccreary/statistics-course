@@ -2,9 +2,9 @@
 title: Residual Plot Analyzer
 description: An interactive MicroSim that helps students evaluate whether a linear model is appropriate by analyzing residual plot patterns. Displays side-by-side scatterplot and residual plot with point correspondence.
 quality_score: 92
-image: /sims/residual-plot-analyzer/residual-plot-analyzer.png
-og:image: /sims/residual-plot-analyzer/residual-plot-analyzer.png
-twitter:image: /sims/residual-plot-analyzer/residual-plot-analyzer.png
+image: sims/residual-plot-analyzer/residual-plot-analyzer.png
+og:image: sims/residual-plot-analyzer/residual-plot-analyzer.png
+twitter:image: sims/residual-plot-analyzer/residual-plot-analyzer.png
 social:
    cards: false
 ---

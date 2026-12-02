@@ -1,7 +1,9 @@
 ---
 title: Undercoverage Visualization
 description: Interactive visualization showing how incomplete sampling frames lead to biased estimates.
-image: /sims/undercoverage-viz/undercoverage-viz.png
+image: sims/undercoverage-viz/undercoverage-viz.png
+social:
+  cards: false
 ---
 
 # Undercoverage Visualization

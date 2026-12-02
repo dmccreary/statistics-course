@@ -2,9 +2,9 @@
 title: Two-Way Table Distribution Calculator
 description: An interactive calculator for computing marginal and conditional distributions from a two-way (contingency) table with editable cells.
 quality_score: 90
-image: /sims/two-way-table-calculator/two-way-table-calculator.png
-og:image: /sims/two-way-table-calculator/two-way-table-calculator.png
-twitter:image: /sims/two-way-table-calculator/two-way-table-calculator.png
+image: sims/two-way-table-calculator/two-way-table-calculator.png
+og:image: sims/two-way-table-calculator/two-way-table-calculator.png
+twitter:image: sims/two-way-table-calculator/two-way-table-calculator.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Guess the Correlation
 description: An interactive MicroSim that challenges students to estimate correlation coefficients from scatterplots, developing intuition for what different r-values look like visually.
-image: /sims/guess-correlation/guess-correlation.png
-og:image: /sims/guess-correlation/guess-correlation.png
-twitter:image: /sims/guess-correlation/guess-correlation.png
+image: sims/guess-correlation/guess-correlation.png
+og:image: sims/guess-correlation/guess-correlation.png
+twitter:image: sims/guess-correlation/guess-correlation.png
 quality_score: 90
 bloom_level: Evaluate
 bloom_verb: Estimate

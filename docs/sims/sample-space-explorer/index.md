@@ -1,7 +1,9 @@
 ---
 title: Sample Space Explorer
 description: Interactive visualization for exploring sample spaces and events for common random phenomena, calculating probabilities by selecting outcomes.
-image: /sims/sample-space-explorer/sample-space-explorer.png
+image: sims/sample-space-explorer/sample-space-explorer.png
+social:
+  cards: false
 ---
 
 # Sample Space Explorer

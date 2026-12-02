@@ -1,9 +1,9 @@
 ---
 title: Standard Deviation Visualization
 description: Interactive histogram showing how standard deviation affects the spread of experimental data, with regenerate button, SD slider, and 1 SD width indicator.
-image: /sims/standard-deviation/standard-deviation.png
-og:image: /sims/standard-deviation/standard-deviation.png
-twitter:image: /sims/standard-deviation/standard-deviation.png
+image: sims/standard-deviation/standard-deviation.png
+og:image: sims/standard-deviation/standard-deviation.png
+twitter:image: sims/standard-deviation/standard-deviation.png
 social:
    cards: false
 ---

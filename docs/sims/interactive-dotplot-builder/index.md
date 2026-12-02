@@ -2,9 +2,9 @@
 title: Interactive Dotplot Builder
 description: An interactive MicroSim where students click on a number line to add data points and construct a dotplot, demonstrating how dotplots visualize the distribution of quantitative data.
 quality_score: 85
-image: /sims/interactive-dotplot-builder/interactive-dotplot-builder.png
-og:image: /sims/interactive-dotplot-builder/interactive-dotplot-builder.png
-twitter:image: /sims/interactive-dotplot-builder/interactive-dotplot-builder.png
+image: sims/interactive-dotplot-builder/interactive-dotplot-builder.png
+og:image: sims/interactive-dotplot-builder/interactive-dotplot-builder.png
+twitter:image: sims/interactive-dotplot-builder/interactive-dotplot-builder.png
 social:
    cards: false
 ---

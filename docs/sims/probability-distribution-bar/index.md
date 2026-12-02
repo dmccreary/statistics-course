@@ -1,7 +1,9 @@
 ---
 title: Probability Distribution Bar Chart
 description: An interactive bar chart showing the probability distribution for rolling a fair six-sided die, demonstrating that each outcome has equal probability of 1/6.
-image: /sims/probability-distribution-bar/probability-distribution-bar.png
+image: sims/probability-distribution-bar/probability-distribution-bar.png
+social:
+  cards: false
 ---
 
 # Probability Distribution Bar Chart

@@ -2,9 +2,9 @@
 title: Population and Sample Visualization
 description: An interactive MicroSim that demonstrates the relationship between a population and a sample by letting students select individuals from a population of students at Lincoln High School.
 quality_score: 85
-image: /sims/population-sample-visual/population-sample-visual.png
-og:image: /sims/population-sample-visual/population-sample-visual.png
-twitter:image: /sims/population-sample-visual/population-sample-visual.png
+image: sims/population-sample-visual/population-sample-visual.png
+og:image: sims/population-sample-visual/population-sample-visual.png
+twitter:image: sims/population-sample-visual/population-sample-visual.png
 social:
    cards: false
 ---

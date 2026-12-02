@@ -2,9 +2,9 @@
 title: Interactive Histogram Explorer
 description: An interactive MicroSim where students examine how changing bin width affects histogram appearance, with multiple datasets and display options.
 quality_score: 92
-image: /sims/histogram-explorer/histogram-explorer.png
-og:image: /sims/histogram-explorer/histogram-explorer.png
-twitter:image: /sims/histogram-explorer/histogram-explorer.png
+image: sims/histogram-explorer/histogram-explorer.png
+og:image: sims/histogram-explorer/histogram-explorer.png
+twitter:image: sims/histogram-explorer/histogram-explorer.png
 social:
    cards: false
 ---

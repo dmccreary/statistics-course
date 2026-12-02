@@ -1,10 +1,12 @@
 ---
 title: AP Statistics
 description: An interactive intelligent AP Statistics textbook that is designed to maximize the probability that you will get college credit for this course.
-image: /img/cover.png
-og:image: /img/cover.png
+image: img/cover.png
+og:image: img/cover.png
 toc:
     - hide
+social:
+  cards: false
 ---
 # AP Statistics
 <style>

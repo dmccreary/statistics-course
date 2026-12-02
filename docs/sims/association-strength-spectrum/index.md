@@ -1,9 +1,9 @@
 ---
 title: Strength of Association Spectrum
 description: An interactive MicroSim that helps students classify associations between categorical variables as strong, moderate, weak, or none by visualizing two-way tables, segmented bar charts, and a strength meter.
-image: /sims/association-strength-spectrum/association-strength-spectrum.png
-og:image: /sims/association-strength-spectrum/association-strength-spectrum.png
-twitter:image: /sims/association-strength-spectrum/association-strength-spectrum.png
+image: sims/association-strength-spectrum/association-strength-spectrum.png
+og:image: sims/association-strength-spectrum/association-strength-spectrum.png
+twitter:image: sims/association-strength-spectrum/association-strength-spectrum.png
 quality_score: 85
 bloom_level: Understand
 bloom_verb: Classify

@@ -1,7 +1,9 @@
 ---
 title: Probability Simulation Lab
 description: Interactive simulation for estimating probabilities through repeated trials, demonstrating how empirical probability converges to theoretical probability.
-image: /sims/probability-simulation-lab/probability-simulation-lab.png
+image: sims/probability-simulation-lab/probability-simulation-lab.png
+social:
+  cards: false
 ---
 
 # Probability Simulation Lab

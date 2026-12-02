@@ -1,9 +1,9 @@
 ---
 title: Randomization Balance Simulator
 description: Simulation that randomly assigns subjects to treatment and control groups and shows how chance balances visible characteristics and a hidden variable, especially with larger samples.
-image: /sims/randomization-balance-sim/randomization-balance-sim.png
-og:image: /sims/randomization-balance-sim/randomization-balance-sim.png
-twitter:image: /sims/randomization-balance-sim/randomization-balance-sim.png
+image: sims/randomization-balance-sim/randomization-balance-sim.png
+og:image: sims/randomization-balance-sim/randomization-balance-sim.png
+twitter:image: sims/randomization-balance-sim/randomization-balance-sim.png
 social:
    cards: false
 quality_score: 98

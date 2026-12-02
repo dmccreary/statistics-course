@@ -2,9 +2,9 @@
 title: Discrete vs Continuous Number Line
 description: An interactive MicroSim that helps students distinguish between discrete and continuous variables by visualizing how values can be plotted on a number line.
 quality_score: 90
-image: /sims/discrete-continuous-numberline/discrete-continuous-numberline.png
-og:image: /sims/discrete-continuous-numberline/discrete-continuous-numberline.png
-twitter:image: /sims/discrete-continuous-numberline/discrete-continuous-numberline.png
+image: sims/discrete-continuous-numberline/discrete-continuous-numberline.png
+og:image: sims/discrete-continuous-numberline/discrete-continuous-numberline.png
+twitter:image: sims/discrete-continuous-numberline/discrete-continuous-numberline.png
 social:
    cards: false
 ---

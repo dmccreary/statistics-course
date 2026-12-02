@@ -2,9 +2,9 @@
 title: Correlation Calculator
 description: An interactive step-by-step calculator that teaches students how to compute the correlation coefficient from paired data, with real-time scatterplot visualization.
 quality_score: 92
-image: /sims/correlation-calculator/correlation-calculator.png
-og:image: /sims/correlation-calculator/correlation-calculator.png
-twitter:image: /sims/correlation-calculator/correlation-calculator.png
+image: sims/correlation-calculator/correlation-calculator.png
+og:image: sims/correlation-calculator/correlation-calculator.png
+twitter:image: sims/correlation-calculator/correlation-calculator.png
 social:
    cards: false
 ---

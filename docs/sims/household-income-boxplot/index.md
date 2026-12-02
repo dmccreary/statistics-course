@@ -2,9 +2,9 @@
 title: Household Income Boxplot Explorer
 description: Interactive MicroSim that uses a boxplot to summarize household incomes and highlight right-skew.
 quality_score: 92
-image: /sims/household-income-boxplot/household-income-boxplot.png
-og:image: /sims/household-income-boxplot/household-income-boxplot.png
-twitter:image: /sims/household-income-boxplot/household-income-boxplot.png
+image: sims/household-income-boxplot/household-income-boxplot.png
+og:image: sims/household-income-boxplot/household-income-boxplot.png
+twitter:image: sims/household-income-boxplot/household-income-boxplot.png
 social:
    cards: false
 ---

@@ -2,9 +2,9 @@
 title: Stemplot Constructor
 description: An interactive MicroSim where students interpret how data values decompose into stems and leaves to build a stemplot visualization.
 quality_score: 90
-image: /sims/stemplot-constructor/stemplot-constructor.png
-og:image: /sims/stemplot-constructor/stemplot-constructor.png
-twitter:image: /sims/stemplot-constructor/stemplot-constructor.png
+image: sims/stemplot-constructor/stemplot-constructor.png
+og:image: sims/stemplot-constructor/stemplot-constructor.png
+twitter:image: sims/stemplot-constructor/stemplot-constructor.png
 social:
    cards: false
 ---

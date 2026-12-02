@@ -2,9 +2,9 @@
 title: Frequency Table Explorer
 description: An interactive MicroSim where students practice calculating relative frequencies and percentages from raw frequency data using adjustable sliders.
 quality_score: 85
-image: /sims/frequency-table-explorer/frequency-table-explorer.png
-og:image: /sims/frequency-table-explorer/frequency-table-explorer.png
-twitter:image: /sims/frequency-table-explorer/frequency-table-explorer.png
+image: sims/frequency-table-explorer/frequency-table-explorer.png
+og:image: sims/frequency-table-explorer/frequency-table-explorer.png
+twitter:image: sims/frequency-table-explorer/frequency-table-explorer.png
 social:
    cards: false
 ---

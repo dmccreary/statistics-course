@@ -2,9 +2,9 @@
 title: Pattern Recognition Gallery
 description: An interactive MicroSim where students classify scatterplots by their form (linear positive, linear negative, nonlinear, no association) to develop pattern recognition skills for bivariate data analysis.
 quality_score: 85
-image: /sims/pattern-recognition-gallery/pattern-recognition-gallery.png
-og:image: /sims/pattern-recognition-gallery/pattern-recognition-gallery.png
-twitter:image: /sims/pattern-recognition-gallery/pattern-recognition-gallery.png
+image: sims/pattern-recognition-gallery/pattern-recognition-gallery.png
+og:image: sims/pattern-recognition-gallery/pattern-recognition-gallery.png
+twitter:image: sims/pattern-recognition-gallery/pattern-recognition-gallery.png
 social:
    cards: false
 ---

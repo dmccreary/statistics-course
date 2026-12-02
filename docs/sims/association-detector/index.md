@@ -2,9 +2,9 @@
 title: Association Detector Visualization
 description: Interactive MicroSim for comparing conditional distributions using side-by-side 100% stacked bar charts to identify evidence of association between categorical variables.
 quality_score: 86
-image: /sims/association-detector/association-detector.png
-og:image: /sims/association-detector/association-detector.png
-twitter:image: /sims/association-detector/association-detector.png
+image: sims/association-detector/association-detector.png
+og:image: sims/association-detector/association-detector.png
+twitter:image: sims/association-detector/association-detector.png
 social:
    cards: false
 ---

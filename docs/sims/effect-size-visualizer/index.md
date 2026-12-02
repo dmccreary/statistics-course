@@ -1,7 +1,9 @@
 ---
 title: Effect Size Visualization
 description: Interactive visualization showing how Cohen's d effect size relates to the visual separation and overlap between two normal distributions.
-image: /sims/effect-size-visualizer/effect-size-visualizer.png
+image: sims/effect-size-visualizer/effect-size-visualizer.png
+social:
+  cards: false
 ---
 
 # Effect Size Visualization

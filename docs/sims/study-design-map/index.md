@@ -2,9 +2,9 @@
 title: Study Design Concept Map
 description: Interactive concept map showing how foundational statistics concepts connect in the context of a real research study about sleep and academic performance.
 quality_score: 90
-image: /sims/study-design-map/study-design-map.png
-og:image: /sims/study-design-map/study-design-map.png
-twitter:image: /sims/study-design-map/study-design-map.png
+image: sims/study-design-map/study-design-map.png
+og:image: sims/study-design-map/study-design-map.png
+twitter:image: sims/study-design-map/study-design-map.png
 social:
    cards: false
 ---

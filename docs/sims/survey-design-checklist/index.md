@@ -1,7 +1,9 @@
 ---
 title: Survey Design Checklist Interactive
 description: Interactive tool for evaluating survey quality by identifying sampling and question design problems.
-image: /sims/survey-design-checklist/survey-design-checklist.png
+image: sims/survey-design-checklist/survey-design-checklist.png
+social:
+  cards: false
 ---
 
 # Survey Design Checklist Interactive

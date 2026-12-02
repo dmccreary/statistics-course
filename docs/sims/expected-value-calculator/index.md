@@ -1,7 +1,9 @@
 ---
 title: Expected Value Calculator
 description: An interactive calculator for computing the expected value of discrete random variables, with step-by-step calculation display and real-time validation.
-image: /sims/expected-value-calculator/expected-value-calculator.png
+image: sims/expected-value-calculator/expected-value-calculator.png
+social:
+  cards: false
 ---
 
 # Expected Value Calculator

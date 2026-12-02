@@ -1,9 +1,9 @@
 ---
 title: Interactive Tree Diagram Builder
 description: Build a probability tree by editing branch probabilities, then multiply along paths to get joint probabilities and reverse the condition.
-image: /sims/tree-diagram-builder/tree-diagram-builder.png
-og:image: /sims/tree-diagram-builder/tree-diagram-builder.png
-twitter:image: /sims/tree-diagram-builder/tree-diagram-builder.png
+image: sims/tree-diagram-builder/tree-diagram-builder.png
+og:image: sims/tree-diagram-builder/tree-diagram-builder.png
+twitter:image: sims/tree-diagram-builder/tree-diagram-builder.png
 social:
    cards: false
 quality_score: 98

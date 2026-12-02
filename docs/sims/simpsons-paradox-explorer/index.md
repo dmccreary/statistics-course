@@ -1,9 +1,9 @@
 ---
 title: Simpson's Paradox Explorer
 description: Bar chart explorer that compares combined success rates with rates separated by subgroup so students can see when and why Simpson's Paradox reverses a conclusion.
-image: /sims/simpsons-paradox-explorer/simpsons-paradox-explorer.png
-og:image: /sims/simpsons-paradox-explorer/simpsons-paradox-explorer.png
-twitter:image: /sims/simpsons-paradox-explorer/simpsons-paradox-explorer.png
+image: sims/simpsons-paradox-explorer/simpsons-paradox-explorer.png
+og:image: sims/simpsons-paradox-explorer/simpsons-paradox-explorer.png
+twitter:image: sims/simpsons-paradox-explorer/simpsons-paradox-explorer.png
 social:
    cards: false
 quality_score: 98

@@ -2,9 +2,9 @@
 title: Variable Types Concept Map
 description: An interactive concept map showing the hierarchy of variable types in statistics, including categorical and quantitative variables, with quantitative further divided into discrete and continuous.
 quality_score: 92
-image: /sims/variable-types-concept-map/variable-types-concept-map.png
-og:image: /sims/variable-types-concept-map/variable-types-concept-map.png
-twitter:image: /sims/variable-types-concept-map/variable-types-concept-map.png
+image: sims/variable-types-concept-map/variable-types-concept-map.png
+og:image: sims/variable-types-concept-map/variable-types-concept-map.png
+twitter:image: sims/variable-types-concept-map/variable-types-concept-map.png
 social:
    cards: false
 ---

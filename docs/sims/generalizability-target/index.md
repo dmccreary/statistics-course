@@ -1,7 +1,9 @@
 ---
 title: Generalizability Target Diagram
 description: Interactive concentric circle diagram visualizing the levels of generalizability from a specific sample outward to broader populations.
-image: /sims/generalizability-target/generalizability-target.png
+image: sims/generalizability-target/generalizability-target.png
+social:
+  cards: false
 ---
 
 # Generalizability Target Diagram

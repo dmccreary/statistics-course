@@ -1,7 +1,9 @@
 ---
 title: Stratified vs. Cluster Sampling Comparison
 description: Interactive visualization comparing stratified and cluster sampling methods.
-image: /sims/stratified-cluster-compare/stratified-cluster-compare.png
+image: sims/stratified-cluster-compare/stratified-cluster-compare.png
+social:
+  cards: false
 ---
 
 # Stratified vs. Cluster Sampling Comparison

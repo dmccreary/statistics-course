@@ -2,9 +2,9 @@
 title: Chapter 2 Concept Map - Displaying Categorical Data
 description: An interactive concept map showing the hierarchy of key concepts in Chapter 2, including Organizing Data, Single Variable Displays, Two Variable Analysis, and Association.
 quality_score: 90
-image: /sims/chapter-2-concept-map/chapter-2-concept-map.png
-og:image: /sims/chapter-2-concept-map/chapter-2-concept-map.png
-twitter:image: /sims/chapter-2-concept-map/chapter-2-concept-map.png
+image: sims/chapter-2-concept-map/chapter-2-concept-map.png
+og:image: sims/chapter-2-concept-map/chapter-2-concept-map.png
+twitter:image: sims/chapter-2-concept-map/chapter-2-concept-map.png
 social:
    cards: false
 ---

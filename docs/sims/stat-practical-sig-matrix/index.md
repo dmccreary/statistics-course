@@ -1,7 +1,9 @@
 ---
 title: Statistical vs Practical Significance Decision Matrix
 description: Interactive 2x2 matrix helping students distinguish between statistical and practical significance with real-world examples.
-image: /sims/stat-practical-sig-matrix/stat-practical-sig-matrix.png
+image: sims/stat-practical-sig-matrix/stat-practical-sig-matrix.png
+social:
+  cards: false
 ---
 
 # Statistical vs Practical Significance Decision Matrix

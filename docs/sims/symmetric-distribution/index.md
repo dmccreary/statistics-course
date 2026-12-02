@@ -2,9 +2,9 @@
 title: Symmetric Distribution Identifier
 description: An interactive quiz MicroSim where students learn to recognize symmetric and asymmetric distributions by comparing histogram shapes and using a fold animation to visualize symmetry.
 quality_score: 85
-image: /sims/symmetric-distribution/symmetric-distribution.png
-og:image: /sims/symmetric-distribution/symmetric-distribution.png
-twitter:image: /sims/symmetric-distribution/symmetric-distribution.png
+image: sims/symmetric-distribution/symmetric-distribution.png
+og:image: sims/symmetric-distribution/symmetric-distribution.png
+twitter:image: sims/symmetric-distribution/symmetric-distribution.png
 social:
    cards: false
 ---

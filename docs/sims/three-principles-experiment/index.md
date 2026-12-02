@@ -1,7 +1,9 @@
 ---
 title: Three Principles of Experimental Design
 description: Interactive infographic showing Control, Randomization, and Replication as the foundational principles of good experimental design.
-image: /sims/three-principles-experiment/three-principles-experiment.png
+image: sims/three-principles-experiment/three-principles-experiment.png
+social:
+  cards: false
 ---
 
 # Three Principles of Experimental Design

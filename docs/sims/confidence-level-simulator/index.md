@@ -1,7 +1,9 @@
 ---
 title: Confidence Level Simulator
 description: Interactive demonstration showing that the confidence level represents the long-run proportion of intervals that capture the true parameter.
-image: /sims/confidence-level-simulator/confidence-level-simulator.png
+image: sims/confidence-level-simulator/confidence-level-simulator.png
+social:
+  cards: false
 ---
 
 # Confidence Level Simulator

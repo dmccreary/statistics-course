@@ -1,7 +1,9 @@
 ---
 title: Experimental Designs Comparison
 description: Interactive comparison of completely randomized, randomized block, and matched pairs experimental designs with animated assignment visualization.
-image: /sims/experimental-designs-compare/experimental-designs-compare.png
+image: sims/experimental-designs-compare/experimental-designs-compare.png
+social:
+  cards: false
 ---
 
 # Experimental Designs Comparison

@@ -2,9 +2,9 @@
 title: Test Scores Boxplot Explorer
 description: Interactive MicroSim that uses boxplots to summarize exam scores and compare two class sections.
 quality_score: 92
-image: /sims/test-scores-boxplot/test-scores-boxplot.png
-og:image: /sims/test-scores-boxplot/test-scores-boxplot.png
-twitter:image: /sims/test-scores-boxplot/test-scores-boxplot.png
+image: sims/test-scores-boxplot/test-scores-boxplot.png
+og:image: sims/test-scores-boxplot/test-scores-boxplot.png
+twitter:image: sims/test-scores-boxplot/test-scores-boxplot.png
 social:
    cards: false
 ---

@@ -2,9 +2,9 @@
 title: Parameter vs Statistic Comparison
 description: An interactive MicroSim demonstrating the difference between population parameters and sample statistics, showing how statistics vary while parameters remain fixed.
 quality_score: 85
-image: /sims/parameter-statistic-compare/parameter-statistic-compare.png
-og:image: /sims/parameter-statistic-compare/parameter-statistic-compare.png
-twitter:image: /sims/parameter-statistic-compare/parameter-statistic-compare.png
+image: sims/parameter-statistic-compare/parameter-statistic-compare.png
+og:image: sims/parameter-statistic-compare/parameter-statistic-compare.png
+twitter:image: sims/parameter-statistic-compare/parameter-statistic-compare.png
 social:
    cards: false
 ---

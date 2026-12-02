@@ -1,7 +1,9 @@
 ---
 title: Binomial Probability Explorer
 description: Interactive exploration of the binomial distribution, showing how the number of trials (n) and probability of success (p) affect the shape, center, and spread. Includes step-by-step formula calculation.
-image: /sims/binomial-probability-explorer/binomial-probability-explorer.png
+image: sims/binomial-probability-explorer/binomial-probability-explorer.png
+social:
+  cards: false
 ---
 
 # Binomial Probability Explorer

@@ -1,9 +1,9 @@
 ---
 title: Bayes' Theorem Visualizer
 description: Icon array and tree diagram of 1,000 people showing how the base rate, sensitivity, and specificity of a test determine the probability of disease given a positive result.
-image: /sims/bayes-theorem-visualizer/bayes-theorem-visualizer.png
-og:image: /sims/bayes-theorem-visualizer/bayes-theorem-visualizer.png
-twitter:image: /sims/bayes-theorem-visualizer/bayes-theorem-visualizer.png
+image: sims/bayes-theorem-visualizer/bayes-theorem-visualizer.png
+og:image: sims/bayes-theorem-visualizer/bayes-theorem-visualizer.png
+twitter:image: sims/bayes-theorem-visualizer/bayes-theorem-visualizer.png
 social:
    cards: false
 quality_score: 98

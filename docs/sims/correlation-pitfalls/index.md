@@ -2,9 +2,9 @@
 title: Correlation Pitfalls Demo
 description: An interactive demonstration where students explore four scenarios where correlation can be misleading - nonlinear data, outlier effects, restricted range, and confounding variables.
 quality_score: 94
-image: /sims/correlation-pitfalls/correlation-pitfalls.png
-og:image: /sims/correlation-pitfalls/correlation-pitfalls.png
-twitter:image: /sims/correlation-pitfalls/correlation-pitfalls.png
+image: sims/correlation-pitfalls/correlation-pitfalls.png
+og:image: sims/correlation-pitfalls/correlation-pitfalls.png
+twitter:image: sims/correlation-pitfalls/correlation-pitfalls.png
 social:
    cards: false
 ---

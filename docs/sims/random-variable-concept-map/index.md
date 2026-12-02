@@ -1,7 +1,9 @@
 ---
 title: Random Variable Concept Map
 description: Interactive concept map showing the relationships between all random variable concepts including probability distributions, expected value, variance, and the binomial and geometric distributions.
-image: /sims/random-variable-concept-map/random-variable-concept-map.png
+image: sims/random-variable-concept-map/random-variable-concept-map.png
+social:
+  cards: false
 ---
 
 # Random Variable Concept Map

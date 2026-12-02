@@ -1,7 +1,9 @@
 ---
 title: Question Wording Effects Simulator
 description: Interactive simulation demonstrating how question wording dramatically affects survey responses.
-image: /sims/question-wording-effects/question-wording-effects.png
+image: sims/question-wording-effects/question-wording-effects.png
+social:
+  cards: false
 ---
 
 # Question Wording Effects Simulator

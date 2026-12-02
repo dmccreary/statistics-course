@@ -1,7 +1,9 @@
 ---
 title: Addition Rule Visualizer
 description: Interactive Venn diagram for visualizing and calculating P(A or B) using the addition rule, with support for mutually exclusive events.
-image: /sims/addition-rule-visualizer/addition-rule-visualizer.png
+image: sims/addition-rule-visualizer/addition-rule-visualizer.png
+social:
+  cards: false
 ---
 
 # Addition Rule Visualizer

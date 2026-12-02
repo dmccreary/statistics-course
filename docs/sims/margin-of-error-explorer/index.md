@@ -1,7 +1,9 @@
 ---
 title: Margin of Error Explorer
 description: Interactive visualization showing how confidence level, sample size, and sample proportion affect the margin of error.
-image: /sims/margin-of-error-explorer/margin-of-error-explorer.png
+image: sims/margin-of-error-explorer/margin-of-error-explorer.png
+social:
+  cards: false
 ---
 
 # Margin of Error Explorer

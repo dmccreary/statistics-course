@@ -2,9 +2,9 @@
 title: Regression Analysis Tool
 description: A comprehensive interactive tool for performing complete linear regression analysis, including equation, interpretation, residual plots, and predictions with extrapolation warnings.
 quality_score: 95
-image: /sims/regression-analysis-tool/regression-analysis-tool.png
-og:image: /sims/regression-analysis-tool/regression-analysis-tool.png
-twitter:image: /sims/regression-analysis-tool/regression-analysis-tool.png
+image: sims/regression-analysis-tool/regression-analysis-tool.png
+og:image: sims/regression-analysis-tool/regression-analysis-tool.png
+twitter:image: sims/regression-analysis-tool/regression-analysis-tool.png
 social:
    cards: false
 ---

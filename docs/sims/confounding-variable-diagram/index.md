@@ -1,9 +1,9 @@
 ---
 title: Confounding Variable Visualizer
 description: Interactive causal diagram and simulated scatterplot showing how a confounding variable creates an apparent relationship between X and Y, and what remains when the confounder is held constant.
-image: /sims/confounding-variable-diagram/confounding-variable-diagram.png
-og:image: /sims/confounding-variable-diagram/confounding-variable-diagram.png
-twitter:image: /sims/confounding-variable-diagram/confounding-variable-diagram.png
+image: sims/confounding-variable-diagram/confounding-variable-diagram.png
+og:image: sims/confounding-variable-diagram/confounding-variable-diagram.png
+twitter:image: sims/confounding-variable-diagram/confounding-variable-diagram.png
 social:
    cards: false
 quality_score: 98

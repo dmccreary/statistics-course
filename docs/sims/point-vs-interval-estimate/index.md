@@ -1,7 +1,9 @@
 ---
 title: Point Estimate vs Interval Estimate
 description: Interactive visualization comparing point estimates and interval estimates for population proportions.
-image: /sims/point-vs-interval-estimate/point-vs-interval-estimate.png
+image: sims/point-vs-interval-estimate/point-vs-interval-estimate.png
+social:
+  cards: false
 ---
 
 # Point Estimate vs Interval Estimate

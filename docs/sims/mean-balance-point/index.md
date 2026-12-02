@@ -2,7 +2,9 @@
 title: Mean as Balance Point
 description: Interactive visualization demonstrating that the mean represents the balance point of a distribution by manipulating data points and observing how the mean shifts.
 quality_score: 90
-image: /sims/mean-balance-point/mean-balance-point.png
+image: sims/mean-balance-point/mean-balance-point.png
+social:
+  cards: false
 ---
 # Mean as Balance Point
 

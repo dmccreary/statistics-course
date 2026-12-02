@@ -1,7 +1,9 @@
 ---
 title: Treatment vs Control Comparison
 description: Interactive step-through visualization demonstrating why control groups are essential for valid experimental conclusions.
-image: /sims/treatment-control-comparison/treatment-control-comparison.png
+image: sims/treatment-control-comparison/treatment-control-comparison.png
+social:
+  cards: false
 ---
 
 # Treatment vs Control Comparison

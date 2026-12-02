@@ -1,7 +1,9 @@
 ---
 title: Critical Value Visualizer
 description: Interactive visualization showing how z* critical values correspond to areas under the standard normal curve.
-image: /sims/critical-value-visualizer/critical-value-visualizer.png
+image: sims/critical-value-visualizer/critical-value-visualizer.png
+social:
+  cards: false
 ---
 
 # Critical Value Visualizer

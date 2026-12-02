@@ -1,7 +1,9 @@
 ---
 title: Law of Large Numbers Demonstrator
 description: Interactive visualization demonstrating how empirical probability converges to theoretical probability as the number of trials increases.
-image: /sims/law-large-numbers/law-large-numbers.png
+image: sims/law-large-numbers/law-large-numbers.png
+social:
+  cards: false
 ---
 
 # Law of Large Numbers Demonstrator

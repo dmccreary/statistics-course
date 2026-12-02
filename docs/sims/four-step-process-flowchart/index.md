@@ -1,7 +1,9 @@
 ---
 title: Four-Step Process Interactive Flowchart
 description: Interactive guide through the STATE, PLAN, DO, CONCLUDE process for statistical inference with mode toggle for hypothesis tests and confidence intervals.
-image: /sims/four-step-process-flowchart/four-step-process-flowchart.png
+image: sims/four-step-process-flowchart/four-step-process-flowchart.png
+social:
+  cards: false
 ---
 
 # Four-Step Process Interactive Flowchart

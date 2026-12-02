@@ -2,9 +2,9 @@
 title: Task Graph Viewer
 description: Interactive MicroSim that visualizes the book task graph and highlights remaining work.
 quality_score: 92
-image: /sims/view-task-graph/view-task-graph.png
-og:image: /sims/view-task-graph/view-task-graph.png
-twitter:image: /sims/view-task-graph/view-task-graph.png
+image: sims/view-task-graph/view-task-graph.png
+og:image: sims/view-task-graph/view-task-graph.png
+twitter:image: sims/view-task-graph/view-task-graph.png
 social:
    cards: false
 ---

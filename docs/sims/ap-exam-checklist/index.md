@@ -1,7 +1,9 @@
 ---
 title: AP Exam Preparation Checklist
 description: Interactive checklist of essential formulas, concepts, and strategies for AP Statistics exam preparation with progress tracking.
-image: /sims/ap-exam-checklist/ap-exam-checklist.png
+image: sims/ap-exam-checklist/ap-exam-checklist.png
+social:
+  cards: false
 ---
 
 # AP Exam Preparation Checklist

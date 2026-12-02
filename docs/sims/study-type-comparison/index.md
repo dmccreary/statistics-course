@@ -1,9 +1,9 @@
 ---
 title: Study Type Comparison Tool
 description: Students classify study descriptions as observational studies or experiments, check key design features, and compare what each design can conclude.
-image: /sims/study-type-comparison/study-type-comparison.png
-og:image: /sims/study-type-comparison/study-type-comparison.png
-twitter:image: /sims/study-type-comparison/study-type-comparison.png
+image: sims/study-type-comparison/study-type-comparison.png
+og:image: sims/study-type-comparison/study-type-comparison.png
+twitter:image: sims/study-type-comparison/study-type-comparison.png
 social:
    cards: false
 quality_score: 98

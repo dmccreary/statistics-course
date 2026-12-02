@@ -1,7 +1,9 @@
 ---
 title: Factors and Levels Tree
 description: Interactive tree diagram showing how factors and levels combine to create experimental treatments.
-image: /sims/factors-levels-tree/factors-levels-tree.png
+image: sims/factors-levels-tree/factors-levels-tree.png
+social:
+  cards: false
 ---
 
 # Factors and Levels Tree

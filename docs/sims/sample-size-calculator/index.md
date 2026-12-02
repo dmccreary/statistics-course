@@ -1,7 +1,9 @@
 ---
 title: Sample Size Calculator
 description: Interactive calculator for determining the sample size needed to achieve a desired margin of error.
-image: /sims/sample-size-calculator/sample-size-calculator.png
+image: sims/sample-size-calculator/sample-size-calculator.png
+social:
+  cards: false
 ---
 
 # Sample Size Calculator

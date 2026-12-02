@@ -2,9 +2,9 @@
 title: Skewness Explorer
 description: Interactive MicroSim where students classify distributions as symmetric, skewed left, or skewed right by examining histograms with real-world contexts and visual hints.
 quality_score: 85
-image: /sims/skewness-explorer/skewness-explorer.png
-og:image: /sims/skewness-explorer/skewness-explorer.png
-twitter:image: /sims/skewness-explorer/skewness-explorer.png
+image: sims/skewness-explorer/skewness-explorer.png
+og:image: sims/skewness-explorer/skewness-explorer.png
+twitter:image: sims/skewness-explorer/skewness-explorer.png
 social:
    cards: false
 ---

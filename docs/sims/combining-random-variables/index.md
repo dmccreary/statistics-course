@@ -1,7 +1,9 @@
 ---
 title: Combining Random Variables Visualizer
 description: Interactive visualization showing how means and variances combine when adding or subtracting independent random variables. Demonstrates the key insight that variances always add.
-image: /sims/combining-random-variables/combining-random-variables.png
+image: sims/combining-random-variables/combining-random-variables.png
+social:
+  cards: false
 ---
 
 # Combining Random Variables Visualizer

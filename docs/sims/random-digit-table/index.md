@@ -1,7 +1,9 @@
 ---
 title: Random Digit Table Simulator
 description: Interactive simulation for practicing simple random sampling using a random digit table.
-image: /sims/random-digit-table/random-digit-table.png
+image: sims/random-digit-table/random-digit-table.png
+social:
+  cards: false
 ---
 
 # Random Digit Table Simulator

@@ -1,7 +1,9 @@
 ---
 title: Experiment Planning Flowchart
 description: Interactive decision flowchart guiding students through the process of designing a complete experiment.
-image: /sims/experiment-planning-flowchart/experiment-planning-flowchart.png
+image: sims/experiment-planning-flowchart/experiment-planning-flowchart.png
+social:
+  cards: false
 ---
 
 # Experiment Planning Flowchart

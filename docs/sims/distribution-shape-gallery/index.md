@@ -2,9 +2,9 @@
 title: Distribution Shape Gallery
 description: An interactive infographic showing three types of distribution shapes - unimodal, bimodal, and uniform - with real-world examples, hover tooltips, and a quiz mode for self-assessment.
 quality_score: 90
-image: /sims/distribution-shape-gallery/distribution-shape-gallery.png
-og:image: /sims/distribution-shape-gallery/distribution-shape-gallery.png
-twitter:image: /sims/distribution-shape-gallery/distribution-shape-gallery.png
+image: sims/distribution-shape-gallery/distribution-shape-gallery.png
+og:image: sims/distribution-shape-gallery/distribution-shape-gallery.png
+twitter:image: sims/distribution-shape-gallery/distribution-shape-gallery.png
 social:
    cards: false
 ---

@@ -2,9 +2,9 @@
 title: SOCS Description Builder
 description: An interactive MicroSim where students compose complete distribution descriptions using the SOCS framework (Shape, Outliers, Center, Spread) by analyzing histograms and selecting appropriate characteristics.
 quality_score: 85
-image: /sims/socs-description-builder/socs-description-builder.png
-og:image: /sims/socs-description-builder/socs-description-builder.png
-twitter:image: /sims/socs-description-builder/socs-description-builder.png
+image: sims/socs-description-builder/socs-description-builder.png
+og:image: sims/socs-description-builder/socs-description-builder.png
+twitter:image: sims/socs-description-builder/socs-description-builder.png
 social:
    cards: false
 ---

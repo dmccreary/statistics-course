@@ -1,9 +1,9 @@
 ---
 title: Conditional Probability Two-Way Table Explorer
 description: Click a row or column of a two-way table to choose the given condition, then click an outcome to see the conditional probability calculated from the counts.
-image: /sims/conditional-probability-table/conditional-probability-table.png
-og:image: /sims/conditional-probability-table/conditional-probability-table.png
-twitter:image: /sims/conditional-probability-table/conditional-probability-table.png
+image: sims/conditional-probability-table/conditional-probability-table.png
+og:image: sims/conditional-probability-table/conditional-probability-table.png
+twitter:image: sims/conditional-probability-table/conditional-probability-table.png
 social:
    cards: false
 quality_score: 98

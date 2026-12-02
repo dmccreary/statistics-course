@@ -1,9 +1,9 @@
 ---
 title: Correlation vs Causation Scenarios
 description: Classification practice where students decide whether a real-world correlation is best explained by X causing Y, Y causing X, or a third variable causing both.
-image: /sims/correlation-causation-scenarios/correlation-causation-scenarios.png
-og:image: /sims/correlation-causation-scenarios/correlation-causation-scenarios.png
-twitter:image: /sims/correlation-causation-scenarios/correlation-causation-scenarios.png
+image: sims/correlation-causation-scenarios/correlation-causation-scenarios.png
+og:image: sims/correlation-causation-scenarios/correlation-causation-scenarios.png
+twitter:image: sims/correlation-causation-scenarios/correlation-causation-scenarios.png
 social:
    cards: false
 quality_score: 98

@@ -2,9 +2,9 @@
 title: Outlier Detective Game
 description: An interactive game where students identify outliers in real-world datasets by examining visual separation in dotplots and histograms.
 quality_score: 92
-image: /sims/outlier-detective/outlier-detective.png
-og:image: /sims/outlier-detective/outlier-detective.png
-twitter:image: /sims/outlier-detective/outlier-detective.png
+image: sims/outlier-detective/outlier-detective.png
+og:image: sims/outlier-detective/outlier-detective.png
+twitter:image: sims/outlier-detective/outlier-detective.png
 social:
    cards: false
 ---

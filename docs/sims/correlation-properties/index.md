@@ -2,9 +2,9 @@
 title: Correlation Properties Explorer
 description: An interactive scatterplot where students drag points, toggle outliers, swap axes, and change units to discover the key properties of the correlation coefficient.
 quality_score: 94
-image: /sims/correlation-properties/correlation-properties.png
-og:image: /sims/correlation-properties/correlation-properties.png
-twitter:image: /sims/correlation-properties/correlation-properties.png
+image: sims/correlation-properties/correlation-properties.png
+og:image: sims/correlation-properties/correlation-properties.png
+twitter:image: sims/correlation-properties/correlation-properties.png
 social:
    cards: false
 ---

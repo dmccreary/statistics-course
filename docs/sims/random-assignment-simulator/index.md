@@ -1,7 +1,9 @@
 ---
 title: Random Assignment Simulator
 description: Interactive simulation for practicing random assignment of experimental units to treatment groups.
-image: /sims/random-assignment-simulator/random-assignment-simulator.png
+image: sims/random-assignment-simulator/random-assignment-simulator.png
+social:
+  cards: false
 ---
 
 # Random Assignment Simulator

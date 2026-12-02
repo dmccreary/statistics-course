@@ -2,9 +2,9 @@
 title: Residual Calculator
 description: An interactive visualization for computing and understanding regression residuals, showing the vertical distance between actual data points and predicted values on a regression line.
 quality_score: 92
-image: /sims/residual-calculator/residual-calculator.png
-og:image: /sims/residual-calculator/residual-calculator.png
-twitter:image: /sims/residual-calculator/residual-calculator.png
+image: sims/residual-calculator/residual-calculator.png
+og:image: sims/residual-calculator/residual-calculator.png
+twitter:image: sims/residual-calculator/residual-calculator.png
 social:
    cards: false
 ---

@@ -1,7 +1,9 @@
 ---
 title: Audience Communication Matcher
 description: Interactive drag-and-drop game teaching students to tailor statistical explanations to different audiences.
-image: /sims/audience-communication-matcher/audience-communication-matcher.png
+image: sims/audience-communication-matcher/audience-communication-matcher.png
+social:
+  cards: false
 ---
 
 # Audience Communication Matcher

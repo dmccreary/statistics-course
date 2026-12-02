@@ -1,7 +1,9 @@
 ---
 title: Bias vs. Variability Target Visualization
 description: Interactive target diagram illustrating the difference between bias (systematic error) and variability (random error) in sampling.
-image: /sims/bias-variability-target/bias-variability-target.png
+image: sims/bias-variability-target/bias-variability-target.png
+social:
+  cards: false
 ---
 
 # Bias vs. Variability Target Visualization

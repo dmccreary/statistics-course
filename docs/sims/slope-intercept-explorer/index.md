@@ -2,9 +2,9 @@
 title: Slope-Intercept Explorer
 description: An interactive MicroSim for exploring how changes to slope and y-intercept affect the regression line and predictions, with real-time visualization of the sum of squared residuals.
 quality_score: 92
-image: /sims/slope-intercept-explorer/slope-intercept-explorer.png
-og:image: /sims/slope-intercept-explorer/slope-intercept-explorer.png
-twitter:image: /sims/slope-intercept-explorer/slope-intercept-explorer.png
+image: sims/slope-intercept-explorer/slope-intercept-explorer.png
+og:image: sims/slope-intercept-explorer/slope-intercept-explorer.png
+twitter:image: sims/slope-intercept-explorer/slope-intercept-explorer.png
 social:
    cards: false
 ---

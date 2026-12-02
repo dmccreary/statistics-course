@@ -1,9 +1,9 @@
 ---
 title: Conditional Probability Calculator
 description: Enter probabilities or counts for A, B, and A and B to see the conditional probability formula applied step by step, with a proportional Venn diagram.
-image: /sims/conditional-probability-calculator/conditional-probability-calculator.png
-og:image: /sims/conditional-probability-calculator/conditional-probability-calculator.png
-twitter:image: /sims/conditional-probability-calculator/conditional-probability-calculator.png
+image: sims/conditional-probability-calculator/conditional-probability-calculator.png
+og:image: sims/conditional-probability-calculator/conditional-probability-calculator.png
+twitter:image: sims/conditional-probability-calculator/conditional-probability-calculator.png
 social:
    cards: false
 quality_score: 98

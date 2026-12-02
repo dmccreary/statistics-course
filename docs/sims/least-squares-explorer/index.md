@@ -2,9 +2,9 @@
 title: Least Squares Explorer
 description: An interactive visualization showing how the least squares method finds the best-fit regression line by minimizing the sum of squared residuals. Students can drag data points and watch the line and residual squares update in real-time.
 quality_score: 92
-image: /sims/least-squares-explorer/least-squares-explorer.png
-og:image: /sims/least-squares-explorer/least-squares-explorer.png
-twitter:image: /sims/least-squares-explorer/least-squares-explorer.png
+image: sims/least-squares-explorer/least-squares-explorer.png
+og:image: sims/least-squares-explorer/least-squares-explorer.png
+twitter:image: sims/least-squares-explorer/least-squares-explorer.png
 social:
    cards: false
 ---

@@ -1,7 +1,9 @@
 ---
 title: Sample Size and Margin of Error Explorer
 description: Interactive visualization demonstrating the relationship between sample size and margin of error for proportions with diminishing returns.
-image: /sims/sample-size-margin-error/sample-size-margin-error.png
+image: sims/sample-size-margin-error/sample-size-margin-error.png
+social:
+  cards: false
 ---
 
 # Sample Size and Margin of Error Explorer

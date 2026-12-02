@@ -2,9 +2,9 @@
 title: Bar Graph Builder
 description: An interactive MicroSim where students construct bar graphs from categorical data by entering category names and frequencies, with options for vertical/horizontal orientation and frequency/relative frequency display.
 quality_score: 85
-image: /sims/bar-graph-builder/bar-graph-builder.png
-og:image: /sims/bar-graph-builder/bar-graph-builder.png
-twitter:image: /sims/bar-graph-builder/bar-graph-builder.png
+image: sims/bar-graph-builder/bar-graph-builder.png
+og:image: sims/bar-graph-builder/bar-graph-builder.png
+twitter:image: sims/bar-graph-builder/bar-graph-builder.png
 social:
    cards: false
 ---

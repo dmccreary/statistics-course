@@ -1,7 +1,9 @@
 ---
 title: Blinding Types Flowchart
 description: Interactive comparison of no blinding, single-blind, and double-blind experimental designs with information flow visualization.
-image: /sims/blinding-flowchart/blinding-flowchart.png
+image: sims/blinding-flowchart/blinding-flowchart.png
+social:
+  cards: false
 ---
 
 # Blinding Types Flowchart

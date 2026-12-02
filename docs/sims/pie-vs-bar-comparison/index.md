@@ -2,9 +2,9 @@
 title: Pie Chart vs Bar Graph Comparison
 description: An interactive MicroSim that displays the same data as both a pie chart and bar graph, helping students analyze when each visualization type is most effective.
 quality_score: 90
-image: /sims/pie-vs-bar-comparison/pie-vs-bar-comparison.png
-og:image: /sims/pie-vs-bar-comparison/pie-vs-bar-comparison.png
-twitter:image: /sims/pie-vs-bar-comparison/pie-vs-bar-comparison.png
+image: sims/pie-vs-bar-comparison/pie-vs-bar-comparison.png
+og:image: sims/pie-vs-bar-comparison/pie-vs-bar-comparison.png
+twitter:image: sims/pie-vs-bar-comparison/pie-vs-bar-comparison.png
 social:
    cards: false
 ---

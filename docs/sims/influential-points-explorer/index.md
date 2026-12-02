@@ -2,9 +2,9 @@
 title: Influential Points Explorer
 description: An interactive MicroSim for exploring how individual points affect regression lines. Students drag a test point to see real-time changes in leverage, residuals, and influence measures.
 quality_score: 92
-image: /sims/influential-points-explorer/influential-points-explorer.png
-og:image: /sims/influential-points-explorer/influential-points-explorer.png
-twitter:image: /sims/influential-points-explorer/influential-points-explorer.png
+image: sims/influential-points-explorer/influential-points-explorer.png
+og:image: sims/influential-points-explorer/influential-points-explorer.png
+twitter:image: sims/influential-points-explorer/influential-points-explorer.png
 social:
    cards: false
 ---
