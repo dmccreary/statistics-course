@@ -50,7 +50,7 @@ This report summarizes the chapter content generation sessions for the AP Statis
 
 Can we predict token usage based on chapter characteristics? This interactive analysis compares three potential predictors.
 
-<iframe src="../../sims/token-prediction/main.html" width="100%" height="620" style="border: 2px solid #2E7D32; border-radius: 8px;"></iframe>
+<iframe src="../sims/token-prediction/main.html" width="100%" height="620" style="border: 2px solid #2E7D32; border-radius: 8px;"></iframe>
 
 ### Regression Comparison
 
