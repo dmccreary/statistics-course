@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/statistics-course/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -51,7 +52,8 @@ cd statistics-course
 ### Install Dependencies
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Build and Serve Locally
@@ -59,15 +61,17 @@ pip install mkdocs mkdocs-material
 ```bash
 mkdocs build
 mkdocs serve
+# or: zensical build -s
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Repository Structure
 
@@ -103,6 +107,7 @@ This work is licensed under the [Creative Commons Attribution-NonCommercial-Shar
 ## Acknowledgements
 
 - **[MkDocs](https://www.mkdocs.org/)** and **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Static site generator and theme
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Learning graph visualization
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting
