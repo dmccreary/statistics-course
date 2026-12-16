@@ -1,6 +1,6 @@
 # Learning Graph for AP Statistics
 
-[View the Learning Graph](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
+[Open the Learning Graph Viewer Fullscreen](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
 
 [View the Intelligent Textbook Generator Task Graph](../sims/view-task-graph/index.md)
 
